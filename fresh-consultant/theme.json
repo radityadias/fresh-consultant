@@ -1,0 +1,11 @@
+{
+    "version": 1,
+    "setting": {
+        "color": {
+            "palette": [
+                {"name": "Foreground", "slug": "foreground", "color": "#08306B"},
+                {"name": "Background", "slug": "background", "color": "#F7FBFF"}
+            ]
+        }
+    }
+}
